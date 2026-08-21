@@ -6,5 +6,6 @@ public class Main {
         System.out.println("It prints a message to the console.");
         System.out.println(new Date());
         System.out.println("Program execution completed.");
+        System.out.println("Thank you for using this program!");
     }
 }
